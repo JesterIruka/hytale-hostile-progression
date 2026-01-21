@@ -21,6 +21,7 @@ public class OreRegistry {
         itemLevel.put("Tool_Pickaxe_Cobalt", 4);
         itemLevel.put("Tool_Pickaxe_Adamantite", 5);
         itemLevel.put("Tool_Pickaxe_Mithril", 6);
+        itemLevel.put("Tool_Pickaxe_Onyxium", 6);
 
         rocks.forEach(type -> {
             blockLevel.put("Ore_Iron_"+type, 1);
@@ -33,6 +34,7 @@ public class OreRegistry {
             blockLevel.put("Ore_Adamantite_"+type, 4);
 
             blockLevel.put("Ore_Mithril_"+type, 5);
+            blockLevel.put("Ore_Onyxium_"+type, 5);
         });
     }
 

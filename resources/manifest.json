@@ -1,9 +1,13 @@
 {
   "Group": "Jester",
   "Name": "HostileProgression",
-  "Version": "1.0.0",
-  "Description": "No description yet.",
-  "Authors": [],
+  "Version": "1.0.1",
+  "Description": "Punish you for not upgrading your amor and pickaxe before exploring the next biome.",
+  "Authors": [
+    {
+      "Name": "JesterIruka"
+    }
+  ],
   "Website": "https://github.com/jesteriruka/hytale-hostile-progression",
   "ServerVersion": "*",
   "Dependencies": {},

@@ -1,5 +1,6 @@
 package dev.jesteriruka.hytale.hostile_progression.config;
 
+import com.hypixel.hytale.server.core.asset.type.item.config.Item;
 import com.hypixel.hytale.server.core.inventory.ItemStack;
 
 import java.util.HashMap;
@@ -39,6 +40,11 @@ public class ArmorRegistry {
         itemLevel.put("Armor_Onyxium_Chest", 5);
         itemLevel.put("Armor_Onyxium_Hands", 5);
         itemLevel.put("Armor_Onyxium_Legs", 5);
+
+        var map = Item.getAssetMap().getAssetMap();
+        map.keySet().stream()
+                .filter(key -> key.startsWith("BlameJared_MinersHelmet_Armor_"))
+                .forEach(key -> itemLevel.put(key, 1));
     }
 
     public static int getArmorLevel(String itemId) {
